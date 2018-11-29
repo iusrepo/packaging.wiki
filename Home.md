@@ -28,4 +28,4 @@ Provides:       foo%{?_isa} = %{version}-%{release}
 Conflicts:      foo < %{version}-%{release}
 ```
 
-These lines will need to be applied to the top level package as well as any subpackages.  Remember that any noarch subpackages can omit the architecture-specific provides.
+These lines will need to be applied to the top level package as well as any subpackages.  Remember that any `noarch` subpackages can omit the architecture-specific provides.
