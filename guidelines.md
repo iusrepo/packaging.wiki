@@ -8,13 +8,13 @@ The most significant difference between a normal Fedora or EPEL package is the m
 Provides:       foo = %{version}-%{release}
 ```
 
-If `foo3` is not a `noarch` package, then it should also contain another architecture-specific provides line.
+Unless `foo3` is a `noarch` package, then it should also contain another architecture-specific provides line.
 
 ```
 Provides:       foo%{?_isa} = %{version}-%{release}
 ```
 
-The `foo3` package will also need to conflict with the stock package name.  There are two reasons for this:  it must not conflict with the name it provides, and more importantly it will have file conflicts with the stock package and thus cannot be installed at the same time.
+The `foo3` package will also need to [conflict](http://rpm.org/user_doc/dependencies.html#conflicts) with the stock package name.  There are two reasons for this:  it must not conflict with the name it provides, and more importantly it will have file conflicts with the stock package and thus cannot be installed at the same time.
 
 ```
 Conflicts:      foo < %{version}-%{release}
