@@ -97,7 +97,7 @@ git commit -m 'Port from Fedora to IUS'
 
 # Build
 
-At this point you should try to build the package.  RPM building basics are outside the scope of this tutorial.  Read the [RPM Packaging Guide](https://rpm-packaging-guide.github.io) instead.  Attempting to build the package for RHEL (such as in an epel-7 mock root) might work right away, or it might take additional work to sort out build requirements or macro differences between Fedora and RHEL.
+At this point you should try to build the package.  RPM building basics are outside the scope of this tutorial.  Read the [RPM Packaging Guide](https://rpm-packaging-guide.github.io) instead.  Attempting to build the package for RHEL (such as in an epel-7 mock root) might work right away, or it might take additional work to sort out build requirements or macro differences between Fedora and RHEL.  During this process it may be useful to compare your working spec file with the equivalent spec file from RHEL, which can be found on https://git.centos.org.  
 
 # Push
 
