@@ -73,7 +73,7 @@ Provide and conflict with the stock package name.
 +Conflicts:      foo < %{version}-%{release}
 ```
 
-Check for any instances of `Obsoletes`.  A Fedora package might obsolete a previous Fedora package name that is still used in RHEL.  An IUS package should never obsolete a stock RHEL package.
+Check for any instances of `Obsoletes`.  A Fedora package might obsolete a previous Fedora package name that is still used in RHEL.  **An IUS package should never obsolete a stock RHEL package**.
 
 ```diff
 -Obsoletes:      foofoo
