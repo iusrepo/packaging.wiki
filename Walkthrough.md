@@ -6,14 +6,14 @@ This is an example walkthrough of creating an IUS package.
 
 Clone the Fedora package source to a directory named with the intended IUS package name.
 
-```
+```sh
 git clone https://src.fedoraproject.org/rpms/foo.git foo3
 cd foo3
 ```
 
 Delete the Fedora remote.
 
-```
+```sh
 git remove remove origin
 ```
 
@@ -21,31 +21,31 @@ git remove remove origin
 
 Remove unnecessary files.
 
-```
+```sh
 git rm .gitignore sources
 ```
 
 Create the traditional rpmbuild directories.
 
-```
+```sh
 mkdir SPECS SOURCES
 ```
 
 Move the `SourceX` and `PatchX` files listed in the spec file to the `SOURCES` directory.
 
-```
+```sh
 git mv *.service *.patch SOURCES/
 ```
 
 Rename the spec file and move it to the `SPECS` directory.
 
-```
+```sh
 git mv foo.spec SPECS/foo3.spec
 ```
 
 Commit these changes.
 
-```
+```sh
 git commit -m 'Initial import from Fedora'
 ```
 
@@ -73,6 +73,12 @@ Provide and conflict with the stock package name.
 +Conflicts:      foo < %{version}-%{release}
 ```
 
+Check for any instances of `Obsoletes`.  A Fedora package might obsolete a previous Fedora package name that is still used in RHEL.  An IUS package should never obsolete a stock RHEL package.
+
+```diff
+-Obsoletes:      foofoo
+```
+
 Modify the `%setup` arguments to account for the tarball top level directory not matching `%{name}-%{version}` (the default).
 
 _Note: Check for other instances of the `%{name}` macro, and changes those back to the original name as well._
@@ -84,7 +90,7 @@ _Note: Check for other instances of the `%{name}` macro, and changes those back 
 
 Commit these changes.
 
-```
+```sh
 git add SPECS/foo3.spec
 git commit -m 'Port from Fedora to IUS'
 ```
