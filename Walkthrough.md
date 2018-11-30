@@ -76,7 +76,7 @@ Provide and conflict with the stock package name.
 Check for any instances of `Obsoletes`.  A Fedora package might obsolete a previous Fedora package name that is still used in RHEL.  **An IUS package should never obsolete a stock RHEL package**.
 
 ```diff
--Obsoletes:      foofoo
+-Obsoletes:      foo-common
 ```
 
 Modify the `%setup` arguments to account for the tarball top level directory not matching `%{name}-%{version}` (the default).
