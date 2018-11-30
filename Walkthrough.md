@@ -98,3 +98,7 @@ git commit -m 'Port from Fedora to IUS'
 # Build
 
 At this point you should try to build the package.  RPM building basics are outside the scope of this tutorial.  Read the [RPM Packaging Guide](https://rpm-packaging-guide.github.io) instead.  Attempting to build the package for RHEL (such as in an epel-7 mock root) might work right away, or it might take additional work to sort out build requirements or macro differences between Fedora and RHEL.
+
+# Push
+
+Once the packaging details are all set, this local repo can be pushed to GitHub by adding a new remote.  Instructions for this are listed on GitHub when you create a new empty repository.
