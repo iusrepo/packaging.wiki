@@ -1,5 +1,3 @@
-# EOL Dates
-
 Below is information we have collected regarding various upstream projects EOL
 policies and relevant dates.  Not all projects have clear policies, so the
 level of detail varies between projects.  Please contact us with corrections or
