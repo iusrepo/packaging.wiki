@@ -3,7 +3,7 @@ policies and relevant dates.  Not all projects have clear policies, so the
 level of detail varies between projects.  Please contact us with corrections or
 additions.
 
-## PHP
+### PHP
 
 * [Supported Versions Table][php-supported-versions]
 * [EOL Versions Table](https://secure.php.net/eol.php)
@@ -31,3 +31,35 @@ additions.
 * 5.7 expected EOL date: [2020-10-21](https://dev.mysql.com/doc/relnotes/mysql/5.7/en/)
 
 [mysql-eol]: https://www.mysql.com/support/eol-notice.html
+
+### MariaDB
+
+* [Maintenance Policy](https://mariadb.org/about/maintenance-policy/)
+* 10.0 expected EOL date: 2019-03-31
+* 10.1 expected EOL date: 2020-10-17
+
+### Python
+
+* [Development Cycle](https://docs.python.org/devguide/devcycle.html)
+* 2.6 EOL date: [2013-10-29](https://www.python.org/dev/peps/pep-0361/)
+* 2.7 expected EOL date: [2020-07-03](https://www.python.org/dev/peps/pep-0373/)
+* 3.0 EOL date: [2009-06-27](https://www.python.org/dev/peps/pep-0361/)
+* 3.1 EOL date: [2012-06-27](https://www.python.org/dev/peps/pep-0375/)
+* 3.2 EOL date: [2016-02-20](https://www.python.org/dev/peps/pep-0392/)
+* 3.3 expected EOL date: [2017-09-29](https://www.python.org/dev/peps/pep-0398/)
+* 3.4 expected EOL date: [2019-03-16](https://www.python.org/dev/peps/pep-0429/)
+* 3.5 expected EOL date: [2020-09-13](https://www.python.org/dev/peps/pep-0478/)
+* 3.6 expected EOL date: [2021-12-23](https://www.python.org/dev/peps/pep-0494/)
+
+### Redis
+
+* [Downloads](https://redis.io/download)
+* 2.6 EOL date: [2015-04-01](https://github.com/antirez/redis/blob/3.0.0/00-RELEASENOTES#L15) (3.0.0 release date)
+* 2.8 EOL date: [2016-05-06](https://github.com/antirez/redis/blob/3.2.0/00-RELEASENOTES#L14) (3.2.0 release date)
+* 3.0 EOL date: [2017-07-14](https://github.com/antirez/redis/blob/4.0.0/00-RELEASENOTES#L14) (4.0.0 release date)
+* 4.0 EOL date: [2018-10-17](https://github.com/antirez/redis/blob/5.0.0/00-RELEASENOTES#L15) (5.0.0 release date)
+* 5.0 expected EOL date: TBD (6.0 release date)
+
+### HAProxy
+
+* Currently supported versions are listed on the [project's homepage](https://www.haproxy.org/#desc).
