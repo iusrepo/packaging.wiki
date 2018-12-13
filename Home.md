@@ -1,5 +1,5 @@
 Welcome to the IUS packaging wiki!
 
-- [IUS Packaging Guidelines](guidelines)
-- [Creating an IUS package](walkthrough)
-- [EOL Dates](EOL-dates)
+- [IUS packaging guidelines](guidelines)
+- [creating an IUS package](walkthrough)
+- [EOL dates](eol-dates)
