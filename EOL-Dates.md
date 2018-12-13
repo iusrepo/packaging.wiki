@@ -57,8 +57,9 @@ additions.
 * 2.6 EOL date: [2015-04-01](https://github.com/antirez/redis/blob/3.0.0/00-RELEASENOTES#L15) (3.0.0 release date)
 * 2.8 EOL date: [2016-05-06](https://github.com/antirez/redis/blob/3.2.0/00-RELEASENOTES#L14) (3.2.0 release date)
 * 3.0 EOL date: [2017-07-14](https://github.com/antirez/redis/blob/4.0.0/00-RELEASENOTES#L14) (4.0.0 release date)
-* 4.0 EOL date: [2018-10-17](https://github.com/antirez/redis/blob/5.0.0/00-RELEASENOTES#L15) (5.0.0 release date)
-* 5.0 expected EOL date: TBD (6.0 release date)
+* 3.2 EOL date: [2018-10-17](https://github.com/antirez/redis/blob/5.0.0/00-RELEASENOTES#L15) (5.0.0 release date)
+* 4.0 expected EOL date: TBD (6.0.0 release date)
+* 5.0 expected EOL date: TBD (7.0.0 release date)
 
 ### HAProxy
 
