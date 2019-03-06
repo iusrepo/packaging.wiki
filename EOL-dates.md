@@ -41,13 +41,14 @@ additions.
 ### Python
 
 * [Development Cycle](https://docs.python.org/devguide/devcycle.html)
+* [Status of Python branches](https://devguide.python.org/#status-of-python-branches)
 * 2.6 EOL date: [2013-10-29](https://www.python.org/dev/peps/pep-0361/)
-* 2.7 expected EOL date: [2020-07-03](https://www.python.org/dev/peps/pep-0373/)
+* 2.7 expected EOL date: [2020-01-01](https://www.python.org/dev/peps/pep-0373/)
 * 3.0 EOL date: [2009-06-27](https://www.python.org/dev/peps/pep-0361/)
 * 3.1 EOL date: [2012-06-27](https://www.python.org/dev/peps/pep-0375/)
 * 3.2 EOL date: [2016-02-20](https://www.python.org/dev/peps/pep-0392/)
-* 3.3 expected EOL date: [2017-09-29](https://www.python.org/dev/peps/pep-0398/)
-* 3.4 expected EOL date: [2019-03-16](https://www.python.org/dev/peps/pep-0429/)
+* 3.3 EOL date: [2017-09-29](https://www.python.org/dev/peps/pep-0398/)
+* 3.4 EOL date: [2019-03-17](https://www.python.org/dev/peps/pep-0429/)
 * 3.5 expected EOL date: [2020-09-13](https://www.python.org/dev/peps/pep-0478/)
 * 3.6 expected EOL date: [2021-12-23](https://www.python.org/dev/peps/pep-0494/)
 
