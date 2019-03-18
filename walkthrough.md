@@ -14,7 +14,7 @@ cd foo3
 Delete the Fedora remote.
 
 ```sh
-git remove remove origin
+git remote remove origin
 ```
 
 ## Rearrange files
