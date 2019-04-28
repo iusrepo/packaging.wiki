@@ -25,28 +25,10 @@ Remove unnecessary files.
 git rm .gitignore sources
 ```
 
-Create the traditional rpmbuild directories.
+Rename the spec file.
 
 ```sh
-mkdir SPECS SOURCES
-```
-
-Move the `SourceX` and `PatchX` files listed in the spec file to the `SOURCES` directory.
-
-```sh
-git mv *.service *.patch SOURCES/
-```
-
-Rename the spec file and move it to the `SPECS` directory.
-
-```sh
-git mv foo.spec SPECS/foo3.spec
-```
-
-Commit these changes.
-
-```sh
-git commit -m 'Initial import from Fedora'
+git mv foo.spec foo3.spec
 ```
 
 ## Convert to replacement package
@@ -56,13 +38,6 @@ Change the package name.
 ```diff
 -Name:           foo
 +Name:           foo3
-```
-
-Add `.ius` string to release.
-
-```diff
--Release:           1%{?dist}
-+Release:           1.ius%{?dist}
 ```
 
 Provide and conflict with the stock package name.
@@ -91,7 +66,7 @@ _Note: Check for other instances of the `%{name}` macro, and changes those back 
 Commit these changes.
 
 ```sh
-git add SPECS/foo3.spec
+git add foo3.spec
 git commit -m 'Port from Fedora to IUS'
 ```
 
