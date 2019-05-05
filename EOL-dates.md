@@ -5,22 +5,25 @@ additions.
 
 ### PHP
 
+[php-supported-versions]: https://php.net/supported-versions.php
+[php-eol]: https://php.net/eol.php
+
 * [Supported Versions Table][php-supported-versions]
-* [EOL Versions Table](https://secure.php.net/eol.php)
+* [EOL Versions Table][php-eol]
 * [Release Process](https://wiki.php.net/rfc/releaseprocess)
 * [Release History (Wikipedia)](https://en.wikipedia.org/wiki/PHP#Release_history)
 * 5.3 EOL date: [2014-08-14][php-eol]
 * 5.4 EOL date: [2015-09-14][php-eol]
 * 5.5 EOL date: [2016-07-21][php-eol]
-* 5.6 expected EOL date: [2018-12-31][php-supported-versions]
+* 5.6 EOL date: [2018-12-31][php-eol]
 * 7.0 EOL date: [2018-12-03][php-eol]
 * 7.1 expected EOL date: [2019-12-01][php-supported-versions]
 * 7.2 expected EOL date: [2020-11-30][php-supported-versions]
-
-[php-supported-versions]: https://secure.php.net/supported-versions.php
-[php-eol]: https://secure.php.net/eol.php
+* 7.3 expected EOL date: [2021-12-06][php-supported-versions]
 
 ### MySQL
+
+[mysql-eol]: https://www.mysql.com/support/eol-notice.html
 
 * [Oracle Premier and Extended Support](https://www.mysql.com/support/)
 * [EOL Announcements][mysql-eol]
@@ -30,13 +33,12 @@ additions.
 * 5.6 expected EOL date: [2021-02-05](https://dev.mysql.com/doc/relnotes/mysql/5.6/en/)
 * 5.7 expected EOL date: [2020-10-21](https://dev.mysql.com/doc/relnotes/mysql/5.7/en/)
 
-[mysql-eol]: https://www.mysql.com/support/eol-notice.html
-
 ### MariaDB
 
 * [Maintenance Policy](https://mariadb.org/about/maintenance-policy/)
 * 10.0 expected EOL date: 2019-03-31
 * 10.1 expected EOL date: 2020-10-17
+* 10.2 expected EOL date: 2022-05-23
 
 ### Python
 
