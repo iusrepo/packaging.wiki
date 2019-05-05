@@ -1,5 +1,3 @@
-# IUS Packaging Guidelines
-
 ## General
 
 IUS packages are usually based on their Fedora counterparts.  Because of that, IUS packages can mostly just follow [Fedora packaging guidelines](https://docs.fedoraproject.org/en-US/packaging-guidelines/), only deviating when necessary.  [EPEL packaging guidelines](https://fedoraproject.org/wiki/EPEL:Packaging) are another useful reference that should be followed if possible.  In the course of creating/maintaining an IUS package, if something non-compliant is discovered that came from the Fedora spec file, it should be reported to the Fedora package maintainer to get corrected.  This will likely benefit IUS in the future when an even newer package is created from the future Fedora spec file.
