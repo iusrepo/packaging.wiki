@@ -1,5 +1,3 @@
-# Creating an IUS package
-
 This is an example walkthrough of creating an IUS package.
 
 ## Initial setup
