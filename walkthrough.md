@@ -54,11 +54,18 @@ Check for any instances of `Obsoletes`.  A Fedora package might obsolete a previ
 
 Modify the `%setup` arguments to account for the tarball top level directory not matching `%{name}-%{version}` (the default).
 
-_Note: Check for other instances of the `%{name}` macro, and changes those back to the original name as well._
-
 ```diff
+ %prep
 -%setup -q
 +%setup -q -n foo-%{version}
+```
+
+Check for other instances of the `%{name}` macro, and changes those back to the original name as well.
+
+```diff
+ %files
+-%{_bindir}/%{name}
++%{_bindir}/foo
 ```
 
 Commit these changes.
