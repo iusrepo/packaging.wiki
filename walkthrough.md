@@ -1,6 +1,6 @@
 This is an example walkthrough of creating an IUS package.
 
-## Initial setup
+### Initial setup
 
 Clone the Fedora package source to a directory named with the intended IUS package name.
 
@@ -15,7 +15,7 @@ Delete the Fedora remote.
 git remote remove origin
 ```
 
-## Rearrange files
+### Rearrange files
 
 Remove unnecessary files.
 
@@ -29,7 +29,7 @@ Rename the spec file.
 git mv foo.spec foo3.spec
 ```
 
-## Convert to replacement package
+### Convert to replacement package
 
 Change the package name.
 
@@ -75,10 +75,10 @@ git add foo3.spec
 git commit -m 'Port from Fedora to IUS'
 ```
 
-# Build
+### Build
 
 At this point you should try to build the package.  RPM building basics are outside the scope of this tutorial.  Read the [RPM Packaging Guide](https://rpm-packaging-guide.github.io) instead.  Attempting to build the package for RHEL (such as in an epel-7 mock root) might work right away, or it might take additional work to sort out build requirements or macro differences between Fedora and RHEL.  During this process it may be useful to compare your working spec file with the equivalent spec file from RHEL, which can be found on https://git.centos.org.  
 
-# Push
+### Push
 
 Once the packaging details are all set, this local repo can be pushed to GitHub by adding a new remote.  Instructions for this are listed on GitHub when you create a new empty repository.
