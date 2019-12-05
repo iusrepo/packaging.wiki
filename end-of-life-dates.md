@@ -5,8 +5,8 @@ additions.
 
 ### PHP
 
-[php-supported-versions]: https://php.net/supported-versions.php
-[php-eol]: https://php.net/eol.php
+[php-supported-versions]: https://www.php.net/supported-versions.php
+[php-eol]: https://www.php.net/eol.php
 
 * [Supported Versions Table][php-supported-versions]
 * [EOL Versions Table][php-eol]
@@ -17,7 +17,7 @@ additions.
 * 5.5 EOL date: [2016-07-21][php-eol]
 * 5.6 EOL date: [2018-12-31][php-eol]
 * 7.0 EOL date: [2018-12-03][php-eol]
-* 7.1 expected EOL date: [2019-12-01][php-supported-versions]
+* 7.1 EOL date: [2019-12-01][php-eol]
 * 7.2 expected EOL date: [2020-11-30][php-supported-versions]
 * 7.3 expected EOL date: [2021-12-06][php-supported-versions]
 
