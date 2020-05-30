@@ -1,1 +1,1 @@
-Welcome to the packaging wiki!
+Welcome to the IUS Packaging Wiki!  See the sidebar for the available pages.  You might also be interested in the [Infrastructure Wiki](https://github.com/iusrepo/infrastructure/wiki).
