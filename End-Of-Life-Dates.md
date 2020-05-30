@@ -20,6 +20,16 @@ additions.
 * 7.1 EOL date: [2019-12-01][php-eol]
 * 7.2 expected EOL date: [2020-11-30][php-supported-versions]
 * 7.3 expected EOL date: [2021-12-06][php-supported-versions]
+* 7.4 expected EOL date: [2022-11-28][php-supported-versions]
+
+### MariaDB
+
+* [Maintenance Policy](https://mariadb.org/about/maintenance-policy/)
+* 10.0 expected EOL date: 2019-03-31
+* 10.1 expected EOL date: 2020-10-17
+* 10.2 expected EOL date: 2022-05-23
+* 10.3 expected EOL date: 2023-05-25
+* 10.4 expected EOL date: 2024-06-18
 
 ### MySQL
 
@@ -32,13 +42,6 @@ additions.
 * 5.5 expected EOL date: [2018-12-03](https://dev.mysql.com/doc/relnotes/mysql/5.5/en/)
 * 5.6 expected EOL date: [2021-02-05](https://dev.mysql.com/doc/relnotes/mysql/5.6/en/)
 * 5.7 expected EOL date: [2020-10-21](https://dev.mysql.com/doc/relnotes/mysql/5.7/en/)
-
-### MariaDB
-
-* [Maintenance Policy](https://mariadb.org/about/maintenance-policy/)
-* 10.0 expected EOL date: 2019-03-31
-* 10.1 expected EOL date: 2020-10-17
-* 10.2 expected EOL date: 2022-05-23
 
 ### Python
 
@@ -61,9 +64,10 @@ additions.
 * 2.8 EOL date: [2016-05-06](https://github.com/antirez/redis/blob/3.2.0/00-RELEASENOTES#L14) (3.2.0 release date)
 * 3.0 EOL date: [2017-07-14](https://github.com/antirez/redis/blob/4.0.0/00-RELEASENOTES#L14) (4.0.0 release date)
 * 3.2 EOL date: [2018-10-17](https://github.com/antirez/redis/blob/5.0.0/00-RELEASENOTES#L15) (5.0.0 release date)
-* 4.0 expected EOL date: TBD (6.0.0 release date)
+* 4.0 EOL date: [2020-04-30](https://github.com/antirez/redis/blob/6.0.0/00-RELEASENOTES#L15) (6.0.0 release date)
 * 5.0 expected EOL date: TBD (7.0.0 release date)
+* 6.0 expected EOL date: TBD (8.0.0 release date)
 
 ### HAProxy
 
-* Currently supported versions are listed on the [project's homepage](https://www.haproxy.org/#desc).
+* Currently supported versions are listed on the [project's homepage](https://www.haproxy.org/#last).
