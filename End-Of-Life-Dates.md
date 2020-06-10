@@ -3,6 +3,13 @@ policies and relevant dates.  Not all projects have clear policies, so the
 level of detail varies between projects.  Please contact us with corrections or
 additions.
 
+Once an upstream branch is EOL, the corresponding IUS packages are no longer
+maintained.  There will be an issue created on [iusrepo/announce][announce]
+to announce the retirement of the packages.  Approximately one month later
+the packages will move to the archive repository.
+
+[announce]: https://github.com/iusrepo/announce
+
 ### PHP
 
 [php-supported-versions]: https://www.php.net/supported-versions.php
@@ -38,8 +45,8 @@ additions.
 * [Oracle Premier and Extended Support](https://www.mysql.com/support/)
 * [EOL Announcements][mysql-eol]
 * [Release History (Wikipedia)](https://en.wikipedia.org/wiki/MySQL#Release_history)
-* 5.1 EOL date: [2013-12-31][mysql-eol]
-* 5.5 expected EOL date: [2018-12-03](https://dev.mysql.com/doc/relnotes/mysql/5.5/en/)
+* 5.1 EOL date: [2013-12-31](https://web.archive.org/web/20160505235430/https://dev.mysql.com/doc/relnotes/mysql/5.1/en/)
+* 5.5 EOL date: [2018-12-03](https://web.archive.org/web/20200131222206/https://dev.mysql.com/doc/relnotes/mysql/5.5/en/)
 * 5.6 expected EOL date: [2021-02-05](https://dev.mysql.com/doc/relnotes/mysql/5.6/en/)
 * 5.7 expected EOL date: [2020-10-21](https://dev.mysql.com/doc/relnotes/mysql/5.7/en/)
 
@@ -48,7 +55,7 @@ additions.
 * [Development Cycle](https://docs.python.org/devguide/devcycle.html)
 * [Status of Python branches](https://devguide.python.org/#status-of-python-branches)
 * 2.6 EOL date: [2013-10-29](https://www.python.org/dev/peps/pep-0361/)
-* 2.7 expected EOL date: [2020-01-01](https://www.python.org/dev/peps/pep-0373/)
+* 2.7 EOL date: [2020-01-01](https://www.python.org/dev/peps/pep-0373/)
 * 3.0 EOL date: [2009-06-27](https://www.python.org/dev/peps/pep-0361/)
 * 3.1 EOL date: [2012-06-27](https://www.python.org/dev/peps/pep-0375/)
 * 3.2 EOL date: [2016-02-20](https://www.python.org/dev/peps/pep-0392/)
