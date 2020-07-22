@@ -7,7 +7,7 @@
 
 ### IUS mock configs
 
-* `/etc/mock/ius-6-x86_64.cfg`
+* `/etc/mock/ius-6-x86_64.cfg` or `~/.config/mock/ius-6-x86_64.cfg`
 
 ```
 include('/etc/mock/epel-6-x86_64.cfg')
@@ -34,7 +34,7 @@ gpgkey = https://repo.ius.io/RPM-GPG-KEY-IUS-6
 """
 ```
 
-* `/etc/mock/ius-7-x86_64.cfg`
+* `/etc/mock/ius-7-x86_64.cfg` or `~/.config/mock/ius-7-x86_64.cfg`
 
 ```
 include('/etc/mock/epel-7-x86_64.cfg')
