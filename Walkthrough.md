@@ -115,3 +115,13 @@ Branch name pattern: `main`
 
 - [x] Require pull request reviews before merging
     - [x] Dismiss stale pull request approvals when new commits are pushed
+
+### Tag
+
+If everything builds as expected in the CI, add a tag and push it to GitHub.  Note that this will not trigger another CI build with the configuration we added earlier.
+
+```sh
+tag=$(rpmspec --srpm --query --queryformat '%{version}-%{release}\n' --undefine dist foo3.spec 2> /dev/null)
+git tag $tag
+git push origin $tag
+```
