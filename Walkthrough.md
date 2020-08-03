@@ -36,6 +36,13 @@ Rename the spec file.
 git mv foo.spec foo3.spec
 ```
 
+Add a Cirrus configuration file as detailed [here](https://github.com/iusrepo/infrastructure/wiki/Build-Process#ci-build).
+
+```sh
+vim .cirrus.yml
+git add .cirrus.yml
+```
+
 ### Convert to replacement package
 
 Change the package name.
@@ -67,7 +74,7 @@ Modify the `%setup` arguments to account for the tarball top level directory not
 +%setup -q -n foo-%{version}
 ```
 
-Check for other instances of the `%{name}` macro, and changes those back to the original name as well.
+Check for other instances of the `%{name}` macro, and changes those back to the original name if necessary.
 
 ```diff
  %files
