@@ -15,6 +15,13 @@ Delete the Fedora remote.
 git remote remove origin
 ```
 
+Create a `main` branch and remove the Fedora default `master` branch (this may be named `rawhide` in the future).
+
+```sh
+git checkout -b main
+git branch -d master
+```
+
 ### Rearrange files
 
 Remove unnecessary files.
@@ -81,4 +88,23 @@ At this point you should try to build the package.  RPM building basics are outs
 
 ### Push
 
-Once the packaging details are all set, this local repo can be pushed to GitHub by adding a new remote.  Instructions for this are listed on GitHub when you create a new empty repository.
+Once the packaging details are complete, create a new empty repository on GitHub, and add it as a remote for your local repository.
+
+```
+git remote add origin git@github.com:iusrepo/foo3.git
+```
+
+Push your `main` branch to the new remote with a tracking reference.
+
+```
+git push -u origin main
+```
+
+Set up a branch protection rule in the GitHub settings.
+
+_Settings_ :arrow_right: _Branches_ :arrow_right: _Add rule_
+
+Branch name pattern: `main`
+
+- [x] Require pull request reviews before merging
+    - [x] Dismiss stale pull request approvals when new commits are pushed
