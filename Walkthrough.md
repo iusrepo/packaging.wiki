@@ -15,7 +15,7 @@ Delete the Fedora remote.
 git remote remove origin
 ```
 
-Create a `main` branch and remove the Fedora default `master` branch (this may be named `rawhide` in the future).
+Create a `main` branch and remove the Fedora default `master` branch (this may be named `rawhide` in the future, see [this discussion](https://pagure.io/fesco/issue/2410)).
 
 ```sh
 git checkout -b main
