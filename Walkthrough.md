@@ -107,6 +107,10 @@ Push your `main` branch to the new remote with a tracking reference.
 git push -u origin main
 ```
 
+Set the repository description to match the summary from the spec file.
+
+_About gear_ :arrow_right: _Description_
+
 Set up a branch protection rule in the GitHub settings.
 
 _Settings_ :arrow_right: _Branches_ :arrow_right: _Add rule_
