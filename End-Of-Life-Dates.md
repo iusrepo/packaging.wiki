@@ -47,8 +47,8 @@ the packages will move to the archive repository.
 * [Release History (Wikipedia)](https://en.wikipedia.org/wiki/MySQL#Release_history)
 * 5.1 EOL date: [2013-12-31](https://web.archive.org/web/20160505235430/https://dev.mysql.com/doc/relnotes/mysql/5.1/en/)
 * 5.5 EOL date: [2018-12-03](https://web.archive.org/web/20200131222206/https://dev.mysql.com/doc/relnotes/mysql/5.5/en/)
-* 5.6 expected EOL date: [2021-02-05](https://dev.mysql.com/doc/relnotes/mysql/5.6/en/)
-* 5.7 expected EOL date: [2020-10-21](https://dev.mysql.com/doc/relnotes/mysql/5.7/en/)
+* 5.6 EOL date: [2021-02-05](https://dev.mysql.com/doc/relnotes/mysql/5.6/en/)
+* 5.7 EOL date: [2020-10-21](https://dev.mysql.com/doc/relnotes/mysql/5.7/en/)
 
 ### Python
 
