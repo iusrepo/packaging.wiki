@@ -33,7 +33,7 @@ the packages will move to the archive repository.
 
 * [Maintenance Policy](https://mariadb.org/about/maintenance-policy/)
 * 10.0 EOL date: 2019-03-31
-* 10.1 expected EOL date: 2020-10-17
+* 10.1 EOL date: 2020-10-17
 * 10.2 expected EOL date: 2022-05-23
 * 10.3 expected EOL date: 2023-05-25
 * 10.4 expected EOL date: 2024-06-18
