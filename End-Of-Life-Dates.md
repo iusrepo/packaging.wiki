@@ -61,7 +61,7 @@ the packages will move to the archive repository.
 * 3.2 EOL date: [2016-02-20](https://www.python.org/dev/peps/pep-0392/)
 * 3.3 EOL date: [2017-09-29](https://www.python.org/dev/peps/pep-0398/)
 * 3.4 EOL date: [2019-03-17](https://www.python.org/dev/peps/pep-0429/)
-* 3.5 expected EOL date: [2020-09-13](https://www.python.org/dev/peps/pep-0478/)
+* 3.5 EOL date: [2020-09-05](https://www.python.org/dev/peps/pep-0478/)
 * 3.6 expected EOL date: [2021-12-23](https://www.python.org/dev/peps/pep-0494/)
 
 ### Redis
