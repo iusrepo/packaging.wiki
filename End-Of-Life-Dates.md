@@ -26,7 +26,7 @@ the packages will move to the archive repository.
 * 7.0 EOL date: [2018-12-03][php-eol]
 * 7.1 EOL date: [2019-12-01][php-eol]
 * 7.2 EOL date: [2020-11-30][php-eol]
-* 7.3 expected EOL date: [2021-12-06][php-supported-versions]
+* 7.3 EOL date: [2021-12-06][php-eol]
 * 7.4 expected EOL date: [2022-11-28][php-supported-versions]
 
 ### MariaDB
@@ -34,7 +34,7 @@ the packages will move to the archive repository.
 * [Maintenance Policy](https://mariadb.org/about/maintenance-policy/)
 * 10.0 EOL date: 2019-03-31
 * 10.1 EOL date: 2020-10-17
-* 10.2 expected EOL date: 2022-05-23
+* 10.2 EOL date: 2022-05-23
 * 10.3 expected EOL date: 2023-05-25
 * 10.4 expected EOL date: 2024-06-18
 
@@ -72,7 +72,7 @@ the packages will move to the archive repository.
 * 3.0 EOL date: [2017-07-14](https://github.com/antirez/redis/blob/4.0.0/00-RELEASENOTES#L14) (4.0.0 release date)
 * 3.2 EOL date: [2018-10-17](https://github.com/antirez/redis/blob/5.0.0/00-RELEASENOTES#L15) (5.0.0 release date)
 * 4 EOL date: [2020-04-30](https://github.com/antirez/redis/blob/6.0.0/00-RELEASENOTES#L15) (6.0.0 release date)
-* 5 expected EOL date: TBD (7.0.0 release date)
+* 5 EOL date: [2022-04-27](https://github.com/redis/redis/blob/7.0.0/00-RELEASENOTES#L15) (7.0.0 release date)
 * 6 expected EOL date: TBD (8.0.0 release date)
 
 ### HAProxy
