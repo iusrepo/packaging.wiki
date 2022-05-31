@@ -78,3 +78,6 @@ the packages will move to the archive repository.
 ### HAProxy
 
 * Currently supported versions are listed on the [project's homepage](https://www.haproxy.org/#last).
+* 1.8 expected EOL date: 2022 Q4
+* 2.0 expected EOL date: 2024 Q2
+* 2.2 expected EOL date: 2025 Q2
